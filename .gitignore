@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 数据集：体积大且有公开下载源，不入库（首次运行 train.py 会自动下载）
+LeNet_shuzishibie/data/
+
+# 训练产物中体积较大的中间文件（保留 best.pt 和图片，便于展示）
+*.pth
+*.onnx
+
+# 编辑器
+.idea/
+*.swp

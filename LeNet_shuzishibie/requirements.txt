@@ -1,0 +1,13 @@
+# LeNet-5 / MNIST 复现环境
+#
+# 安装方式（torch 的 cu128 版本不在 PyPI 上，必须指定镜像索引）：
+#   pip install -r requirements.txt --extra-index-url https://mirror.sjtu.edu.cn/pytorch-wheels/cu128
+#
+# 如果只装 CPU 版（不带 CUDA），把下面两行的 +cu128 去掉，直接 pip install 即可。
+# 版本对应关系：torch 2.9.0 <-> torchvision 0.24.0，两者必须成对安装。
+
+torch==2.9.0+cu128
+torchvision==0.24.0+cu128
+numpy==2.4.6
+pillow==13.0.0
+matplotlib==3.11.2
